@@ -11,6 +11,6 @@ _stsp.push({
 
 When the element is clicked, a request will be made to: 
 
-`/__ssobj/track?event=header2Click&sequence=1`
+`/__ssobj/track?event=BannerClicked&sequence=1`
 
 Where 'sequence=XX' will hold the index number of the clicked banner. So the first banner click will have sequence=1, second one 2, etc.
