@@ -10,6 +10,8 @@
 
 [Filter events](Filter-events)
 
+[Custom event listeners](Custom-event-listeners)
+
 ***
 
 [Setup AET metric in sitespect](Setup-metric-for-AET)
