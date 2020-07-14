@@ -21,6 +21,10 @@ This will minify the script, and add the latest version number to the minified v
 ## Validating if your changes work
 To test this script, open 'index.html' in a browser, and click the 'Init test' button on the top right. 
 
-The index.html can also be used to validate your changes while developing.
-
 **This only works after a fresh reload with no user input. If anything is clicked, this test will fail!**
+
+## Developing
+The index.html can also be used to validate your changes while developing. Change the script reference to /tracking.js instead of /tracking.min.js. When running the tests, do set this back so we are actually testing the code that will be deployed.
+
+## Be aware of deployed environments
+This script is deployed in all kinds of environments, where the visitor can have a fairly old browser. Keep in mind while developing that we support at least ie9+, so watch out for recent JS functions, and run the automated test in an IE9 (emulated in IE11) browser before deploying. 
