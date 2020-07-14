@@ -2,6 +2,19 @@ This script can be used to add event tracking to a campaign.
 
 ### Basic usage
 
+To send a event to sitespect, push a object to _stsp:
+
+```javascript
+var _stsp = _stsp || [];
+_stsp.push({
+    'event':'clickOnMainCTA'
+});
+```
+
+When the event is pushed to _stsp, a request will be made to: `/__ssobj/track?event=clickOnMainCTA`
+
+### Easy click listener
+
 In order to add click tracking to specific elements on the page, you can use the following javascript:
 ```javascript
 var _stsp = _stsp || [];
@@ -11,4 +24,18 @@ _stsp.push({
 });
 ```
 
-When the element is clicked, a request will be made to: `/__ssobj/track?event=clickOnMainCTA`
+When the 'selector' property is provided, AET will by default listen for clicks on the element.
+
+### Attribute breakdown
+
+
+```javascript
+{
+    'event':'clickOnMainCTA'            // Name for the event to be send to STSP                * Required
+    'selector':'button.btn--primary',   // Selector for the event listener                        Optional
+    'callback': data => {}              // Function to be executed after event has been sent      Optional
+    'filter': $node => {}               // Function that is evaluated before event is sent        Optional
+    'form': '#newsletterForm'           // when provided, will add a submit listener to a form    Optional
+    'track': 'change'                   // when provided, changes the event listener type         Optional
+}
+```
