@@ -39,7 +39,7 @@ When the 'selector' property is provided, AET will by default listen for clicks 
     'track': 'change'                   // when provided, changes the event listener type                Optional
     'delay': 500                        // when provided, will add a delay of .5s before event is sent   Optional
     'match': {                          // when provided, will filter on document.location object        Optional
-         pathname: '/en/contact'.   
+         pathname: '/en/contact'
     }
 }
 ```
