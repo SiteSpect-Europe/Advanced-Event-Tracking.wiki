@@ -13,7 +13,9 @@ _stsp.push({
 });
 ```
 
-When the element is clicked, a request will be made to: `/__ssobj/track?event=header2Click&some-attribute=some-value&header-title=Contact us`
+When the element is clicked, a request will be made to: 
+
+`/__ssobj/track?event=header2Click&some-attribute=some-value&header-title=Contact us`
 
 
 ## Reserved attributes
