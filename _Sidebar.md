@@ -8,6 +8,8 @@
 
 [Enumerate elements](Enumerate-element)
 
+[Filter events](Filter-events)
+
 ***
 
 [Setup AET metric in sitespect](Setup-metric-for-AET)
