@@ -12,6 +12,8 @@
 
 [Custom event listeners](Custom-event-listeners)
 
+[FAQ](FAQ)
+
 ***
 
 [Setup AET metric in sitespect](Setup-metric-for-AET)
