@@ -28,3 +28,6 @@ The index.html can also be used to validate your changes while developing. Chang
 
 ## Be aware of deployed environments
 This script is deployed in all kinds of environments, where the visitor can have a fairly old browser. Keep in mind while developing that we support at least ie9+, so watch out for recent JS functions, and run the automated test in an IE9 (emulated in IE11) browser before deploying. 
+
+After pushing the new changes to the repository, you can use the following URL to test on different machines/environments:
+https://sitespect-europe.github.io/Advanced-Event-Tracking/
