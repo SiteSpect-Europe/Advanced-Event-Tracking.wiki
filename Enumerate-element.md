@@ -1,4 +1,4 @@
-To easily add the # of the target when sending the event, you can add the attribute 'enumerate' to the AET event object. This expects a boolean, and when true, will add the index of the current element compared to the selector to the request.
+To easily add the index number of the target when sending the event, you can add the attribute 'enumerate' to the AET event object. This expects a boolean, and when true, will add the index of the current element compared to the selector to the request.
 
 Lets say you have multiple banners in the sidebar, when setting up the AET Object as follows:
 ```js
