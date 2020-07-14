@@ -26,7 +26,7 @@ _stsp.push({
 
 When the 'selector' property is provided, AET will by default listen for clicks on the element.
 
-### Attribute breakdown
+### AET attributes
 
 
 ```javascript
