@@ -31,11 +31,12 @@ When the 'selector' property is provided, AET will by default listen for clicks 
 
 ```javascript
 {
-    'event':'clickOnMainCTA'            // Name for the event to be send to STSP                * Required
-    'selector':'button.btn--primary',   // Selector for the event listener                        Optional
-    'callback': data => {}              // Function to be executed after event has been sent      Optional
-    'filter': $node => {}               // Function that is evaluated before event is sent        Optional
-    'form': '#newsletterForm'           // when provided, will add a submit listener to a form    Optional
-    'track': 'change'                   // when provided, changes the event listener type         Optional
+    'event':'clickOnMainCTA'            // Name for the event to be send to STSP                       * Required
+    'selector':'button.btn--primary',   // Selector for the event listener                               Optional
+    'callback': data => {}              // Function to be executed after event has been sent             Optional
+    'filter': $node => {}               // Function that is evaluated before event is sent               Optional
+    'form': '#newsletterForm'           // when provided, will add a submit listener to a form           Optional
+    'track': 'change'                   // when provided, changes the event listener type                Optional
+    'delay': 500                        // when provided, will add a delay of .5s before event is sent   Optional
 }
 ```
