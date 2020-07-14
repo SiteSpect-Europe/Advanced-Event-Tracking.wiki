@@ -1,4 +1,4 @@
-When an event is sent, the callback function is called. With this you can, for instance, send an event to GA.
+When an event is sent, the callback function is called. With this you can, for instance, also send the event to GA.
 
 ```js
 _stsp.push({
