@@ -8,12 +8,12 @@ Triggers: (any HTML content page)
 * Header Content-Type: ```text/html```
 
 Search: 
-```
+```html
 </body>
 ```
 
 Replace: 
-```
+```html
 <script>[Advanced-Event-Tracking-Script-Contents]</script>
 </body>
 ```
