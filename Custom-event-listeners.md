@@ -6,8 +6,9 @@ For instance, you want to send an event when a user started typing in an input f
 var _stsp = _stsp || [];
 var hasUsedSearchBox = false;
 _stsp.push({
-    'selector':'.searchbox input',
-    'event':'SearchboxTyped',
+    'selector': '.searchbox input',
+    'event': 'SearchboxTyped',
+    'track': 'keyup',
     'filter': function(){
         return hasUsedSearchBox === false
     },
