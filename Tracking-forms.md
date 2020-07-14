@@ -11,6 +11,8 @@ _stsp.push({
 });
 ```
 
+Results in: `/__ssobj/track?event=FormSubmitted`
+
 This will only work if there is an actual submit event triggered on the form. 
 
 ## Track manually
@@ -36,6 +38,23 @@ _stsp.push({
 });
 ```
 
+Results in: `/__ssobj/track?event=FormSubmitted`
+
+## Track form submissions with element values
+To track a form submission with element values, add the following:
+
+```javascript
+var _stsp = _stsp || [];
+_stsp.push({
+    'event': 'FormSubmitted',
+    'form':'form#newsletterForm',
+    'customer-type': function($formNode){
+        return $formNode.querySelector('input.c-type').value
+    }
+});
+```
+
+Results in: `/__ssobj/track?event=FormSubmitted&customer-type=B2C`
 
 ## Tracking select boxes
 To track select boxes, you can use AET to listen for specific events.
@@ -49,6 +68,10 @@ _stsp.push({
     'type':'change'
 });
 ```
-In this case, because of the 'type: change' AET will add the value of the target element to the event, so it will become:
-`/__ssobj/track?event=SortOrderChanged&value=price-desc`
+
+Results in: `/__ssobj/track?event=SortOrderChanged&value=price-desc`
+
+In this case, because of the 'type: change' AET will add the value of the target element to the event.
+
+
 
