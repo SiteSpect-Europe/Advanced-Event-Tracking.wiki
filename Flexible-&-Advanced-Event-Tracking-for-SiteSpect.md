@@ -1,5 +1,3 @@
-## Flexible & Advanced Event Tracking for SiteSpect
-
 This script can be used to add event tracking to a campaign.
 
 ### Basic usage
