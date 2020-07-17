@@ -2,7 +2,7 @@
 All event handlers are put on the document. If a component has called event.preventPropognation, and stopped the event from bubbling up the DOM, AET won't be able to detect it.
 
 To fix this, set a manual event listener on the element, and use the following push to send a metric manually:
-```
+```js
 _stsp.push({
     'event': 'SomeEventToBeSent'
 });
