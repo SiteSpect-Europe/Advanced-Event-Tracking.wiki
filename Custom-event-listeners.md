@@ -9,10 +9,10 @@ _stsp.push({
     'selector': '.searchbox input',
     'event': 'SearchboxTyped',
     'track': 'keyup',
-    'filter': function(){
+    'filter': function($node, event){
         return hasUsedSearchBox === false
     },
-    'callback': function(){
+    'callback': function(data, event){
          hasUsedSearchBox = true
     },
 });
