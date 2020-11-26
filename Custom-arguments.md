@@ -7,7 +7,7 @@ _stsp.push({
     'selector':'h2',
     'event':'header2Click',
     'some-attribute': 'some-value',
-    'header-title': function($node){
+    'header-title': function($node, event){
          return $node.innerText
     },
 });
