@@ -4,7 +4,7 @@ When an event is sent, the callback function is called. With this you can, for i
 _stsp.push({
     'selector':'#mainCta',
     'event':'CtaClicked',
-    'callback': function(data){
+    'callback': function(data, event){
          /**
           * data =
           * {
@@ -12,6 +12,9 @@ _stsp.push({
           * }
           * 
           * Data = the AET event object, with the custom attributes included, methods / functional keys excluded
+          * 
+          * event = Original click event, or other event when using the 'track' property
+          * 
           **/
          datalayer.push(data)
     }
