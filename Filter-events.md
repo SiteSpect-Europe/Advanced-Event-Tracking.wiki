@@ -10,7 +10,7 @@ var _stsp = _stsp || [];
 _stsp.push({
     'selector':'.searchbox button',
     'event':'Search',
-    'filter': function(element){
+    'filter': function(element, event){
         // only send event when search value isn't empty
         return document.querySelector('.searchbox input[type="search']).value !== '';
     }
