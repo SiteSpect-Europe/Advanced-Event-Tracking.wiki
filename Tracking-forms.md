@@ -29,7 +29,7 @@ _stsp.push({
     'selector':'#newsletterForm button#submit', // target selector for listener
 
     // no errors elements in form?
-    'filter': function(){
+    'filter': function($node, event){
         return document.querySelectorAll('#newsletterForm .has-error').length === 0
     },
 
@@ -48,7 +48,7 @@ var _stsp = _stsp || [];
 _stsp.push({
     'event': 'FormSubmitted',
     'form':'form#newsletterForm',
-    'customer-type': function($formNode){
+    'customer-type': function($formNode, event){
         return $formNode.querySelector('input.c-type').value
     }
 });
