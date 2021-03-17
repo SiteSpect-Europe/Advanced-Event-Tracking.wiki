@@ -3,7 +3,7 @@ All event handlers are put on the document. If a component has called event.prev
 
 To fix this, set a manual event listener on the element, and use the following push to send a metric manually:
 ```js
-_stsp.push({
+window._stsp.push({
     'event': 'SomeEventToBeSent'
 });
 ```
