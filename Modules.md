@@ -6,8 +6,8 @@ If you want to install a single module, be sure to load it after the AET core ha
 Modules:
 * [Element in view](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-element_in_view)
 * [Datalayer listener](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-datalayer)
-* Request listener (XHR, fetch and beacons)
-* SPA adapter
-* Bubble fix
+* [Request listener (XHR, fetch and beacons)](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-request-listener)
+* [SPA adapter](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-SPA-Adapter)
+* [Bubble fix] (https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-bubble-fix)
 
 
