@@ -3,9 +3,9 @@ If you want to listen to another event then 'click', you can define the event ty
 For instance, you want to send an event when a user started typing in an input field
 
 ```javascript
-var _stsp = _stsp || [];
+window._stsp = window._stsp || [];
 var hasUsedSearchBox = false;
-_stsp.push({
+window._stsp.push({
     'selector': '.searchbox input',
     'event': 'SearchboxTyped',
     'track': 'keyup',
