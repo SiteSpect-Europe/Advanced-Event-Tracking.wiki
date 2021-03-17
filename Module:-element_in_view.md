@@ -3,7 +3,7 @@ With the element_in_view module, it's possible to send events whenever some elem
 When providing the "persistent" attribute, the document will keep tracking the banner even when it has been visible. This could be used to track how many times a specific element has been in the view. 
 
 ## Example usage
-```
+```js
 window._stsp.push({
 	'event': "SaleBannerVisible",
 	'selector': "#banner-313",
