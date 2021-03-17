@@ -12,6 +12,8 @@
 
 [Custom event listeners](Custom-event-listeners)
 
+[Modules](Modules)
+
 [FAQ](FAQ)
 
 ***
