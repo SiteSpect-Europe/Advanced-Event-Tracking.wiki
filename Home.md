@@ -5,8 +5,8 @@ This script can be used to add event tracking to a campaign.
 To send a event to sitespect, push a object to _stsp:
 
 ```javascript
-var _stsp = _stsp || [];
-_stsp.push({
+window._stsp = window._stsp || [];
+window._stsp.push({
     'event':'clickOnMainCTA'
 });
 ```
@@ -17,8 +17,8 @@ When the event is pushed to _stsp, a request will be made to: `/__ssobj/track?ev
 
 In order to add click tracking to specific elements on the page, you can use the following javascript:
 ```javascript
-var _stsp = _stsp || [];
-_stsp.push({
+window._stsp = window._stsp || [];
+window._stsp.push({
     'selector':'button.btn--primary',
     'event':'clickOnMainCTA'
 });
