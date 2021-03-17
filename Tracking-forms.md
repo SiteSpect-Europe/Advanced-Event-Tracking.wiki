@@ -4,8 +4,8 @@ To track forms, or elements within a form, AET has some options:
 To track a form submission, add the following:
 
 ```javascript
-var _stsp = _stsp || [];
-_stsp.push({
+window._stsp = window._stsp || [];
+window._stsp.push({
     'event': 'FormSubmitted',
     'form':'form#newsletterForm'
 });
@@ -23,8 +23,8 @@ When using this setup, it's recommended to add a delay for the origins site scri
 
 
 ```javascript
-var _stsp = _stsp || [];
-_stsp.push({
+window._stsp = window._stsp || [];
+window._stsp.push({
     'event': 'FormSubmitted',                   // name of the event
     'selector':'#newsletterForm button#submit', // target selector for listener
 
@@ -44,8 +44,8 @@ Results in: `/__ssobj/track?event=FormSubmitted`
 To track a form submission with element values, add the following:
 
 ```javascript
-var _stsp = _stsp || [];
-_stsp.push({
+window._stsp = window._stsp || [];
+window._stsp.push({
     'event': 'FormSubmitted',
     'form':'form#newsletterForm',
     'customer-type': function($formNode, event){
@@ -61,8 +61,8 @@ To track select boxes, you can use AET to listen for specific events.
 
 Send an event when select boxes change value:
 ```javascript
-var _stsp = _stsp || [];
-_stsp.push({
+window._stsp = window._stsp || [];
+window._stsp.push({
     'selector':'#filters select.sort-order',
     'event':'SortOrderChanged',
     'type':'change'
