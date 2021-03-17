@@ -19,4 +19,4 @@ _stsp.push({
 To use the module, add the module script code after the AET code. 
 
 Module script:
-https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/blob/master/dist/tracking.module.element_in_view.min.js
+https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/blob/master/dist/modules/aet.module.element_in_view.min.js
