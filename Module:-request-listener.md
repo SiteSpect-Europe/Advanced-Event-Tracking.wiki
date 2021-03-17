@@ -4,13 +4,13 @@ You can use the ```url_match``` attribute to define the URL condition. This can 
 
 ## Example usage
 ```js
-_stsp.push({
+window._stsp.push({
 	event: "GALoaded",
 	url_match: "google-analytics.com/analytics.js",
 	track: 'request'
 })
 
-_stsp.push({
+window._stsp.push({
 	event: "ProductQuickPreview",
 	url_match: /api\/.*-quickpreview/,
 	track: 'request',
