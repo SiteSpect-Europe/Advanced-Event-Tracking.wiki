@@ -2,7 +2,7 @@ To easily add the index number of the target when sending the event, you can add
 
 Lets say you have multiple banners in the sidebar, when setting up the AET Object as follows:
 ```js
-_stsp.push({
+window._stsp.push({
     'selector':'.sidebar .banner',
     'event':'BannerClicked',
     'enumerate': true
