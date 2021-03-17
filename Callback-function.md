@@ -1,7 +1,8 @@
-When an event is sent, the callback function is called. With this you can, for instance, also send the event to GA.
+When an event is sent, the callback function is executed. <br>
+With this you can, for instance, also send the event to GA.
 
 ```js
-_stsp.push({
+window._stsp.push({
     'selector':'#mainCta',
     'event':'CtaClicked',
     'callback': function(data, event){
