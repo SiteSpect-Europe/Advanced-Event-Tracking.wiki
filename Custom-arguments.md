@@ -2,8 +2,8 @@ To add custom arguments to an AET event, just add more attributes.
 Any custom attribute can be a function, where the return value will be used for the request.
 
 ```javascript
-var _stsp = _stsp || [];
-_stsp.push({
+window._stsp = window._stsp || [];
+window._stsp.push({
     'selector':'h2',
     'event':'header2Click',
     'some-attribute': 'some-value',
