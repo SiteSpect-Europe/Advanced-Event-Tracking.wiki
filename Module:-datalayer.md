@@ -7,7 +7,7 @@ You can define any part of the event as the trigger to send the event.
 ```js
 window._stsp.push({
 	'event': "DataLayer event",
-	'selector': true,
+	'selector': true, // < required
 	'track': "datalayer",
 	'filter': function($node, item){
 		try {
