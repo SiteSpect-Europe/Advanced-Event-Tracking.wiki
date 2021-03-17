@@ -3,7 +3,7 @@
 If the event did not fire, it could have multiple causes. 
 ### Selector is incorrect
 It might be that the selector is incorrect. If you test the selector in the console, does it find it?
-```document.querySelector('[someElement]"]')```
+```document.querySelector('#some-element')```
 ### Is AET loaded?
 This can be checked by validating if ```window.SS.Tracking``` is defined and has methods.
 
