@@ -4,7 +4,7 @@ This module will monkeypatch the datalayer object. Any time an event is added, t
 You can define any part of the event as the trigger to send the event.
 
 ## Example usage
-```
+```js
 window._stsp.push({
 	'event': "DataLayer event",
 	'selector': true,
