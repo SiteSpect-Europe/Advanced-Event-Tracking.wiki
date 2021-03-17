@@ -1,0 +1,13 @@
+There are optional modules that you can include to enable extra tracking options.
+
+If you want to be able to use all the modules, simply use the aet.combined.js instead of aet.js
+If you want to install a single module, be sure to load it after the AET core has loaded.
+
+Modules:
+* Element in view
+* Datalayer listener
+* Request listener (XHR, fetch and beacons)
+* SPA adapter
+* Bubble fix
+
+
