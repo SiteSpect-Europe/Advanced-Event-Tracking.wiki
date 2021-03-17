@@ -6,8 +6,8 @@ When the filter key is provided with a function, this is executed at the moment 
 The result of this filter function (true/false) will indicate if the event should be sent.
 
 ```javascript
-var _stsp = _stsp || [];
-_stsp.push({
+window._stsp = window._stsp || [];
+window._stsp.push({
     'selector':'.searchbox button',
     'event':'Search',
     'filter': function(element, event){
@@ -23,8 +23,8 @@ It's also possible to filter on document.location parameters.
 For instance, if you want the event only to be sent on '.com' and '.nl' environment, you could use the match.hostname filter:
 
 ```javascript
-var _stsp = _stsp || [];
-_stsp.push({
+window._stsp = window._stsp || [];
+window._stsp.push({
     'selector':'h2',
     'event':'header2Click',
     'match': {
