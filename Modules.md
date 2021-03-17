@@ -4,7 +4,7 @@ If you want to be able to use all the modules, simply use the aet.combined.js in
 If you want to install a single module, be sure to load it after the AET core has loaded.
 
 Modules:
-* [Element in view](Module:-element_in_view)
+* [Element in view](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-element_in_view)
 * Datalayer listener
 * Request listener (XHR, fetch and beacons)
 * SPA adapter
