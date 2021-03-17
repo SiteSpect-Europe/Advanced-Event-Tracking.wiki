@@ -4,8 +4,6 @@
 
 [Tracking forms](Tracking-forms)
 
-[Callback function](Callback-function)
-
 [Enumerate elements](Enumerate-element)
 
 [Filter events](Filter-events)
