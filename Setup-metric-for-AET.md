@@ -11,9 +11,9 @@ As parameter value, use the event name you defined in the _stsp push.
 If you want to use the 'capture value' option for a metric, use 'value' as the key for the custom attribute.
 
 ```js
-_stsp.push({
+window._stsp.push({
     'selector':'.favorites #open',
-    'track': 'FavoritesOpened',
+    'event': 'FavoritesOpened', // < This should be the value you use for the eventTrack metric
 
     // when using 'value' as key, you can use 'capture value' option in metric setup
     'value': function(){
