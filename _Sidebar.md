@@ -14,7 +14,7 @@
 
 - [Element in view](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-element_in_view)
 - [Datalayer listener](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-datalayer)
-- [Request listener (XHR, fetch and beacons)](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-request-listener)
+- [Request listener](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-request-listener)
 - [SPA adapter](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-SPA-Adapter)
 - [Bubble fix](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-bubble-fix)
 
