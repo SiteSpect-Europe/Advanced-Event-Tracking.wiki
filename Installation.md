@@ -22,3 +22,6 @@ Replace:
 <script>/* contents of aet.min.js / aet.combined.js */</script>
 </body>
 ```
+
+# Counted metrics
+It is possible to update the WATTS data on the page after a counted metric is fired. When providing "counted_metric: true" with a metric, AET will call the function defined in "window.SS.Tracking.asmtCallBack". Make sure to define this if you want to use this functionality. It should call the same function as the SPA library calls when using "ss_dom_var.setAsmtCallback"
