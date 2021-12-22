@@ -17,6 +17,7 @@
 - [Request listener](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-request-listener)
 - [SPA adapter](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-SPA-Adapter)
 - [Bubble fix](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-bubble-fix)
+- [Media query](https://github.com/SiteSpect-Europe/Advanced-Event-Tracking/wiki/Module:-media-query)
 
 [FAQ](FAQ)
 
