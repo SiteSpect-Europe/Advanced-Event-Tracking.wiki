@@ -9,6 +9,7 @@ window._stsp.push({
 	'selector': "#banner-313",
 	'persistent': true,
 	'track': "element_in_view",
+        'treshold' : .5, // 50% in view
 	'callback': function(data){
 		console.log('Title seen, event has been sent!', data)
 	}
