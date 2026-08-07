@@ -8,7 +8,7 @@
 
 [Filter events](Filter-events)
 
-[Debounce](Debounce-events)
+[Debounce events](Debounce-events)
 
 [Custom event listeners](Custom-event-listeners)
 
