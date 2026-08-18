@@ -24,5 +24,10 @@ window._stsp.push({
     'throttle': 1000 // Send and then block similar events for 1000ms
 });
 
+window._stsp.push({
+    'event': 'button_clicked',
+    'ratelimit': 2000 // Fires at most once every 2000ms (2 seconds)
+});
+
 
 
